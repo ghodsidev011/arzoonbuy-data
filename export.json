@@ -1,0 +1,162 @@
+{
+  "export_version": "1.0",
+  "generated_at": "2026-12-15T14:41:40",
+  "currency_standard": "IRT (تومان)",
+  "stock_status_values": [
+    "in_stock",
+    "out_of_stock",
+    "unknown"
+  ],
+  "products": [
+    {
+      "product_id": 1,
+      "key": "cfg-6d7d7db9a250",
+      "canonical_title": "هندزفری بلوتوثی انکر مدل SoundCore Life U2i",
+      "brand": "انکر (anker)",
+      "model": "a3213",
+      "gtin": null,
+      "store_products": [
+        {
+          "store": {
+            "code": "gooshishop",
+            "name": "گوشی‌شاپ"
+          },
+          "url": "https://gooshishop.com/gsp-10254/هندزفری-بلوتوث-انکر-soundcore-life-u2i-مدل-a3213-anker-soundcore-life-u2i-bluetooth-handsfree",
+          "latest_price": {
+            "price_toman": 4499000.0,
+            "currency_raw": "IRR",
+            "is_valid": true,
+            "checked_at": "2026-12-15 14:41:36",
+            "extraction_method": "json_ld"
+          },
+          "latest_stock": {
+            "status": "in_stock",
+            "checked_at": "2026-12-15 14:41:36"
+          },
+          "price_history": [
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-13 17:22:44"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-13 17:23:04"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-13 20:13:30"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-13 20:57:52"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-13 21:02:05"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-13 21:28:33"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-15 14:41:36"
+            }
+          ]
+        },
+        {
+          "store": {
+            "code": "technolife",
+            "name": "تکنولایف"
+          },
+          "url": "https://www.technolife.com/product-9784/هندزفری-بی-سیم-انکر-مدل-soundcore-life-u2i",
+          "latest_price": {
+            "price_toman": 455000.0,
+            "currency_raw": "IRR",
+            "is_valid": true,
+            "checked_at": "2026-12-15 14:41:37",
+            "extraction_method": "adapter_specific:next_data"
+          },
+          "latest_stock": {
+            "status": "in_stock",
+            "checked_at": "2026-12-15 14:41:37"
+          },
+          "price_history": [
+            {
+              "price_toman": 425000.0,
+              "checked_at": "2026-12-13 17:22:47"
+            },
+            {
+              "price_toman": 425000.0,
+              "checked_at": "2026-12-13 17:23:06"
+            },
+            {
+              "price_toman": 425000.0,
+              "checked_at": "2026-12-13 20:13:31"
+            },
+            {
+              "price_toman": 425000.0,
+              "checked_at": "2026-12-13 20:57:54"
+            },
+            {
+              "price_toman": 425000.0,
+              "checked_at": "2026-12-13 21:02:07"
+            },
+            {
+              "price_toman": 425000.0,
+              "checked_at": "2026-12-13 21:28:34"
+            },
+            {
+              "price_toman": 455000.0,
+              "checked_at": "2026-12-15 14:41:37"
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "valid_store_count": 2,
+        "cheapest": 455000.0,
+        "most_expensive": 4499000.0,
+        "price_difference": 4044000.0,
+        "cheapest_buyable_offer": {
+          "store": {
+            "code": "technolife",
+            "name": "تکنولایف"
+          },
+          "price_toman": 455000.0,
+          "url": "https://www.technolife.com/product-9784/هندزفری-بی-سیم-انکر-مدل-soundcore-life-u2i"
+        }
+      }
+    },
+    {
+      "product_id": 2,
+      "key": "cfg-f3736cfeadc2",
+      "canonical_title": "هدفون بی‌سیم انکر مدل SoundCore Liberty Air",
+      "brand": "انکر (anker)",
+      "model": "a3902",
+      "gtin": null,
+      "store_products": [
+        {
+          "store": {
+            "code": "technolife",
+            "name": "تکنولایف"
+          },
+          "url": "https://www.technolife.com/product-1188/هدفون-بی-سیم-انکر-مدل-soundcore-liberty-air-a3902",
+          "latest_price": null,
+          "latest_stock": {
+            "status": "unknown",
+            "checked_at": "2026-12-15 14:41:39"
+          },
+          "price_history": []
+        }
+      ],
+      "comparison": {
+        "valid_store_count": 0,
+        "cheapest": null,
+        "most_expensive": null,
+        "price_difference": 0,
+        "cheapest_buyable_offer": null
+      }
+    }
+  ]
+}
