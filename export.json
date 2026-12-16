@@ -1,6 +1,6 @@
 {
   "export_version": "1.0",
-  "generated_at": "2026-12-16T07:19:03",
+  "generated_at": "2026-12-16T18:43:14",
   "currency_standard": "IRT (تومان)",
   "stock_status_values": [
     "in_stock",
@@ -26,12 +26,12 @@
             "price_toman": 4499000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-16 07:18:59",
+            "checked_at": "2026-12-16 18:43:09",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-16 07:18:59"
+            "checked_at": "2026-12-16 18:43:09"
           },
           "price_history": [
             {
@@ -77,6 +77,10 @@
             {
               "price_toman": 4499000.0,
               "checked_at": "2026-12-16 07:18:59"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-16 18:43:09"
             }
           ]
         },
@@ -87,15 +91,15 @@
           },
           "url": "https://www.technolife.com/product-9784/هندزفری-بی-سیم-انکر-مدل-soundcore-life-u2i",
           "latest_price": {
-            "price_toman": 455000.0,
+            "price_toman": 452700.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-16 07:19:00",
+            "checked_at": "2026-12-16 18:43:11",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-16 07:19:00"
+            "checked_at": "2026-12-16 18:43:11"
           },
           "price_history": [
             {
@@ -141,21 +145,25 @@
             {
               "price_toman": 455000.0,
               "checked_at": "2026-12-16 07:19:00"
+            },
+            {
+              "price_toman": 452700.0,
+              "checked_at": "2026-12-16 18:43:11"
             }
           ]
         }
       ],
       "comparison": {
         "valid_store_count": 2,
-        "cheapest": 455000.0,
+        "cheapest": 452700.0,
         "most_expensive": 4499000.0,
-        "price_difference": 4044000.0,
+        "price_difference": 4046300.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
             "name": "تکنولایف"
           },
-          "price_toman": 455000.0,
+          "price_toman": 452700.0,
           "url": "https://www.technolife.com/product-9784/هندزفری-بی-سیم-انکر-مدل-soundcore-life-u2i"
         }
       }
@@ -177,7 +185,7 @@
           "latest_price": null,
           "latest_stock": {
             "status": "unknown",
-            "checked_at": "2026-12-16 07:19:03"
+            "checked_at": "2026-12-16 18:43:13"
           },
           "price_history": []
         }
