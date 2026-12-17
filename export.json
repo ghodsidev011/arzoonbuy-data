@@ -1,6 +1,6 @@
 {
   "export_version": "1.0",
-  "generated_at": "2026-12-17T14:08:20",
+  "generated_at": "2026-12-17T23:25:11",
   "currency_standard": "IRT (تومان)",
   "stock_status_values": [
     "in_stock",
@@ -26,12 +26,12 @@
             "price_toman": 4499000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-17 14:08:16",
+            "checked_at": "2026-12-17 23:25:07",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-17 14:08:16"
+            "checked_at": "2026-12-17 23:25:07"
           },
           "price_history": [
             {
@@ -93,6 +93,10 @@
             {
               "price_toman": 4499000.0,
               "checked_at": "2026-12-17 14:08:16"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-17 23:25:07"
             }
           ]
         },
@@ -106,12 +110,12 @@
             "price_toman": 449900.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-17 14:08:17",
+            "checked_at": "2026-12-17 23:25:08",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-17 14:08:17"
+            "checked_at": "2026-12-17 23:25:08"
           },
           "price_history": [
             {
@@ -173,6 +177,10 @@
             {
               "price_toman": 449900.0,
               "checked_at": "2026-12-17 14:08:17"
+            },
+            {
+              "price_toman": 449900.0,
+              "checked_at": "2026-12-17 23:25:08"
             }
           ]
         }
@@ -209,7 +217,7 @@
           "latest_price": null,
           "latest_stock": {
             "status": "unknown",
-            "checked_at": "2026-12-17 14:08:20"
+            "checked_at": "2026-12-17 23:25:11"
           },
           "price_history": []
         }
