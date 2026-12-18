@@ -1,6 +1,6 @@
 {
   "export_version": "1.0",
-  "generated_at": "2026-12-17T23:25:11",
+  "generated_at": "2026-12-18T10:58:45",
   "currency_standard": "IRT (تومان)",
   "stock_status_values": [
     "in_stock",
@@ -23,15 +23,15 @@
           },
           "url": "https://gooshishop.com/gsp-10254/هندزفری-بلوتوث-انکر-soundcore-life-u2i-مدل-a3213-anker-soundcore-life-u2i-bluetooth-handsfree",
           "latest_price": {
-            "price_toman": 4499000.0,
+            "price_toman": 4747000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-17 23:25:07",
+            "checked_at": "2026-12-18 10:58:40",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-17 23:25:07"
+            "checked_at": "2026-12-18 10:58:40"
           },
           "price_history": [
             {
@@ -97,6 +97,10 @@
             {
               "price_toman": 4499000.0,
               "checked_at": "2026-12-17 23:25:07"
+            },
+            {
+              "price_toman": 4747000.0,
+              "checked_at": "2026-12-18 10:58:40"
             }
           ]
         },
@@ -110,12 +114,12 @@
             "price_toman": 449900.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-17 23:25:08",
+            "checked_at": "2026-12-18 10:58:42",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-17 23:25:08"
+            "checked_at": "2026-12-18 10:58:42"
           },
           "price_history": [
             {
@@ -181,6 +185,10 @@
             {
               "price_toman": 449900.0,
               "checked_at": "2026-12-17 23:25:08"
+            },
+            {
+              "price_toman": 449900.0,
+              "checked_at": "2026-12-18 10:58:42"
             }
           ]
         }
@@ -188,8 +196,8 @@
       "comparison": {
         "valid_store_count": 2,
         "cheapest": 449900.0,
-        "most_expensive": 4499000.0,
-        "price_difference": 4049100.0,
+        "most_expensive": 4747000.0,
+        "price_difference": 4297100.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
@@ -217,7 +225,7 @@
           "latest_price": null,
           "latest_stock": {
             "status": "unknown",
-            "checked_at": "2026-12-17 23:25:11"
+            "checked_at": "2026-12-18 10:58:45"
           },
           "price_history": []
         }
