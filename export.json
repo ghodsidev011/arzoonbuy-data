@@ -1,6 +1,6 @@
 {
   "export_version": "1.0",
-  "generated_at": "2026-12-24T15:31:21",
+  "generated_at": "2026-12-25T02:15:32",
   "currency_standard": "IRT (تومان)",
   "stock_status_values": [
     "in_stock",
@@ -26,18 +26,14 @@
             "price_toman": 4499000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:03",
+            "checked_at": "2026-12-25 02:14:24",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:03"
+            "checked_at": "2026-12-25 02:14:24"
           },
           "price_history": [
-            {
-              "price_toman": 4499000.0,
-              "checked_at": "2026-12-13 21:02:05"
-            },
             {
               "price_toman": 4499000.0,
               "checked_at": "2026-12-13 21:28:33"
@@ -153,6 +149,10 @@
             {
               "price_toman": 4499000.0,
               "checked_at": "2026-12-24 15:30:03"
+            },
+            {
+              "price_toman": 4499000.0,
+              "checked_at": "2026-12-25 02:14:24"
             }
           ]
         },
@@ -166,18 +166,14 @@
             "price_toman": 460000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:05",
+            "checked_at": "2026-12-25 02:14:25",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:05"
+            "checked_at": "2026-12-25 02:14:25"
           },
           "price_history": [
-            {
-              "price_toman": 425000.0,
-              "checked_at": "2026-12-13 21:02:07"
-            },
             {
               "price_toman": 425000.0,
               "checked_at": "2026-12-13 21:28:34"
@@ -293,6 +289,10 @@
             {
               "price_toman": 460000.0,
               "checked_at": "2026-12-24 15:30:05"
+            },
+            {
+              "price_toman": 460000.0,
+              "checked_at": "2026-12-25 02:14:25"
             }
           ]
         }
@@ -329,7 +329,7 @@
           "latest_price": null,
           "latest_stock": {
             "status": "unknown",
-            "checked_at": "2026-12-24 15:30:07"
+            "checked_at": "2026-12-25 02:14:27"
           },
           "price_history": []
         }
@@ -360,12 +360,12 @@
             "price_toman": 420000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:10",
+            "checked_at": "2026-12-25 02:14:30",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:10"
+            "checked_at": "2026-12-25 02:14:30"
           },
           "price_history": [
             {
@@ -435,6 +435,10 @@
             {
               "price_toman": 420000.0,
               "checked_at": "2026-12-24 15:30:10"
+            },
+            {
+              "price_toman": 420000.0,
+              "checked_at": "2026-12-25 02:14:30"
             }
           ]
         },
@@ -445,15 +449,15 @@
           },
           "url": "https://gooshishop.com/gsp-10270/هندزفری-بلوتوث-انکر-soundcore-r50i-مدل-a3949-anker-soundcore-r50i-bluetooth-handsfree",
           "latest_price": {
-            "price_toman": 3649000.0,
+            "price_toman": 3900000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:10",
+            "checked_at": "2026-12-25 02:14:30",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:10"
+            "checked_at": "2026-12-25 02:14:30"
           },
           "price_history": [
             {
@@ -523,6 +527,10 @@
             {
               "price_toman": 3649000.0,
               "checked_at": "2026-12-24 15:30:10"
+            },
+            {
+              "price_toman": 3900000.0,
+              "checked_at": "2026-12-25 02:14:30"
             }
           ]
         }
@@ -530,8 +538,8 @@
       "comparison": {
         "valid_store_count": 2,
         "cheapest": 420000.0,
-        "most_expensive": 3649000.0,
-        "price_difference": 3229000.0,
+        "most_expensive": 3900000.0,
+        "price_difference": 3480000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
@@ -560,12 +568,12 @@
             "price_toman": 4100000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:12",
+            "checked_at": "2026-12-25 02:14:32",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:12"
+            "checked_at": "2026-12-25 02:14:32"
           },
           "price_history": [
             {
@@ -635,6 +643,10 @@
             {
               "price_toman": 4100000.0,
               "checked_at": "2026-12-24 15:30:12"
+            },
+            {
+              "price_toman": 4100000.0,
+              "checked_at": "2026-12-25 02:14:32"
             }
           ]
         },
@@ -645,15 +657,15 @@
           },
           "url": "https://gooshishop.com/gsp-23370/گوشی-موبایل-سامسونگ-مدل-گلکسی-a07-4g-ظرفیت-64-گیگابایت-رم-4-گیگابایت",
           "latest_price": {
-            "price_toman": 42271000.0,
+            "price_toman": 42371000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:13",
+            "checked_at": "2026-12-25 02:14:33",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:13"
+            "checked_at": "2026-12-25 02:14:33"
           },
           "price_history": [
             {
@@ -723,6 +735,10 @@
             {
               "price_toman": 42271000.0,
               "checked_at": "2026-12-24 15:30:13"
+            },
+            {
+              "price_toman": 42371000.0,
+              "checked_at": "2026-12-25 02:14:33"
             }
           ]
         }
@@ -730,8 +746,8 @@
       "comparison": {
         "valid_store_count": 2,
         "cheapest": 4100000.0,
-        "most_expensive": 42271000.0,
-        "price_difference": 38171000.0,
+        "most_expensive": 42371000.0,
+        "price_difference": 38271000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
@@ -760,12 +776,12 @@
             "price_toman": 7900000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:15",
+            "checked_at": "2026-12-25 02:14:34",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:15"
+            "checked_at": "2026-12-25 02:14:34"
           },
           "price_history": [
             {
@@ -831,6 +847,10 @@
             {
               "price_toman": 7900000.0,
               "checked_at": "2026-12-24 15:30:15"
+            },
+            {
+              "price_toman": 7900000.0,
+              "checked_at": "2026-12-25 02:14:34"
             }
           ]
         },
@@ -844,12 +864,12 @@
             "price_toman": 81284000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:16",
+            "checked_at": "2026-12-25 02:14:35",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:16"
+            "checked_at": "2026-12-25 02:14:35"
           },
           "price_history": [
             {
@@ -919,6 +939,10 @@
             {
               "price_toman": 81284000.0,
               "checked_at": "2026-12-24 15:30:16"
+            },
+            {
+              "price_toman": 81284000.0,
+              "checked_at": "2026-12-25 02:14:35"
             }
           ]
         }
@@ -961,7 +985,7 @@
           },
           "latest_stock": {
             "status": "unknown",
-            "checked_at": "2026-12-24 15:30:18"
+            "checked_at": "2026-12-25 02:14:37"
           },
           "price_history": [
             {
@@ -1028,12 +1052,12 @@
             "price_toman": 159648000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:19",
+            "checked_at": "2026-12-25 02:14:37",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
-            "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:19"
+            "status": "out_of_stock",
+            "checked_at": "2026-12-25 02:14:37"
           },
           "price_history": [
             {
@@ -1103,6 +1127,10 @@
             {
               "price_toman": 159648000.0,
               "checked_at": "2026-12-24 15:30:19"
+            },
+            {
+              "price_toman": 159648000.0,
+              "checked_at": "2026-12-25 02:14:37"
             }
           ]
         },
@@ -1116,12 +1144,12 @@
             "price_toman": 155650000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:25",
+            "checked_at": "2026-12-25 02:14:42",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:25"
+            "checked_at": "2026-12-25 02:14:42"
           },
           "price_history": [
             {
@@ -1191,6 +1219,10 @@
             {
               "price_toman": 155650000.0,
               "checked_at": "2026-12-24 15:30:25"
+            },
+            {
+              "price_toman": 155650000.0,
+              "checked_at": "2026-12-25 02:14:42"
             }
           ]
         }
@@ -1198,8 +1230,8 @@
       "comparison": {
         "valid_store_count": 3,
         "cheapest": 15690000.0,
-        "most_expensive": 159648000.0,
-        "price_difference": 143958000.0,
+        "most_expensive": 155650000.0,
+        "price_difference": 139960000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
@@ -1228,12 +1260,12 @@
             "price_toman": 13860000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:26",
+            "checked_at": "2026-12-25 02:14:43",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:26"
+            "checked_at": "2026-12-25 02:14:43"
           },
           "price_history": [
             {
@@ -1295,6 +1327,10 @@
             {
               "price_toman": 13860000.0,
               "checked_at": "2026-12-24 15:30:26"
+            },
+            {
+              "price_toman": 13860000.0,
+              "checked_at": "2026-12-25 02:14:43"
             }
           ]
         },
@@ -1308,12 +1344,12 @@
             "price_toman": 140760000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:26",
+            "checked_at": "2026-12-25 02:14:43",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:26"
+            "checked_at": "2026-12-25 02:14:43"
           },
           "price_history": [
             {
@@ -1383,6 +1419,10 @@
             {
               "price_toman": 140760000.0,
               "checked_at": "2026-12-24 15:30:26"
+            },
+            {
+              "price_toman": 140760000.0,
+              "checked_at": "2026-12-25 02:14:43"
             }
           ]
         },
@@ -1401,7 +1441,7 @@
           },
           "latest_stock": {
             "status": "unknown",
-            "checked_at": "2026-12-24 15:30:30"
+            "checked_at": "2026-12-25 02:14:47"
           },
           "price_history": [
             {
@@ -1504,12 +1544,12 @@
             "price_toman": 16900000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:31",
+            "checked_at": "2026-12-25 02:14:48",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:31"
+            "checked_at": "2026-12-25 02:14:48"
           },
           "price_history": [
             {
@@ -1579,6 +1619,10 @@
             {
               "price_toman": 16900000.0,
               "checked_at": "2026-12-24 15:30:31"
+            },
+            {
+              "price_toman": 16900000.0,
+              "checked_at": "2026-12-25 02:14:48"
             }
           ]
         },
@@ -1589,15 +1633,15 @@
           },
           "url": "https://gooshishop.com/gsp-30508/گوشی-موبایل-سامسونگ-مدل-گلکسی-a57-5g-ظرفیت-256-گیگابایت-رم-8-گیگابایت-ویتنام",
           "latest_price": {
-            "price_toman": 169014000.0,
+            "price_toman": 171340000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:31",
+            "checked_at": "2026-12-25 02:14:48",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:31"
+            "checked_at": "2026-12-25 02:14:48"
           },
           "price_history": [
             {
@@ -1667,6 +1711,10 @@
             {
               "price_toman": 169014000.0,
               "checked_at": "2026-12-24 15:30:31"
+            },
+            {
+              "price_toman": 171340000.0,
+              "checked_at": "2026-12-25 02:14:48"
             }
           ]
         }
@@ -1674,8 +1722,8 @@
       "comparison": {
         "valid_store_count": 2,
         "cheapest": 16900000.0,
-        "most_expensive": 169014000.0,
-        "price_difference": 152114000.0,
+        "most_expensive": 171340000.0,
+        "price_difference": 154440000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
@@ -1704,12 +1752,12 @@
             "price_toman": 22000000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:33",
+            "checked_at": "2026-12-25 02:14:50",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:33"
+            "checked_at": "2026-12-25 02:14:50"
           },
           "price_history": [
             {
@@ -1779,6 +1827,10 @@
             {
               "price_toman": 22000000.0,
               "checked_at": "2026-12-24 15:30:33"
+            },
+            {
+              "price_toman": 22000000.0,
+              "checked_at": "2026-12-25 02:14:50"
             }
           ]
         },
@@ -1789,15 +1841,15 @@
           },
           "url": "https://gooshishop.com/gsp-23300/گوشی-موبایل-سامسونگ-مدل-گلکسی-s25-fe-ظرفیت-256-گیگابایت-رم-8-گیگابایت-ویتنام",
           "latest_price": {
-            "price_toman": 217005000.0,
+            "price_toman": 221513000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:34",
+            "checked_at": "2026-12-25 02:14:50",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:34"
+            "checked_at": "2026-12-25 02:14:50"
           },
           "price_history": [
             {
@@ -1867,6 +1919,10 @@
             {
               "price_toman": 217005000.0,
               "checked_at": "2026-12-24 15:30:34"
+            },
+            {
+              "price_toman": 221513000.0,
+              "checked_at": "2026-12-25 02:14:50"
             }
           ]
         },
@@ -1880,12 +1936,12 @@
             "price_toman": 217900000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:36",
+            "checked_at": "2026-12-25 02:14:53",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:36"
+            "checked_at": "2026-12-25 02:14:53"
           },
           "price_history": [
             {
@@ -1955,6 +2011,10 @@
             {
               "price_toman": 217900000.0,
               "checked_at": "2026-12-24 15:30:36"
+            },
+            {
+              "price_toman": 217900000.0,
+              "checked_at": "2026-12-25 02:14:53"
             }
           ]
         }
@@ -1962,8 +2022,8 @@
       "comparison": {
         "valid_store_count": 3,
         "cheapest": 22000000.0,
-        "most_expensive": 217900000.0,
-        "price_difference": 195900000.0,
+        "most_expensive": 221513000.0,
+        "price_difference": 199513000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
@@ -1992,12 +2052,12 @@
             "price_toman": 27599000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:37",
+            "checked_at": "2026-12-25 02:14:53",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "out_of_stock",
-            "checked_at": "2026-12-24 15:30:37"
+            "checked_at": "2026-12-25 02:14:53"
           },
           "price_history": [
             {
@@ -2067,6 +2127,10 @@
             {
               "price_toman": 27599000.0,
               "checked_at": "2026-12-24 15:30:37"
+            },
+            {
+              "price_toman": 27599000.0,
+              "checked_at": "2026-12-25 02:14:53"
             }
           ]
         }
@@ -2097,12 +2161,12 @@
             "price_toman": 12376000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:40",
+            "checked_at": "2026-12-25 02:14:55",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "out_of_stock",
-            "checked_at": "2026-12-24 15:30:40"
+            "checked_at": "2026-12-25 02:14:55"
           },
           "price_history": [
             {
@@ -2172,6 +2236,10 @@
             {
               "price_toman": 12376000.0,
               "checked_at": "2026-12-24 15:30:40"
+            },
+            {
+              "price_toman": 12376000.0,
+              "checked_at": "2026-12-25 02:14:55"
             }
           ]
         }
@@ -2202,12 +2270,12 @@
             "price_toman": 8429900.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:40",
+            "checked_at": "2026-12-25 02:14:56",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:40"
+            "checked_at": "2026-12-25 02:14:56"
           },
           "price_history": [
             {
@@ -2277,6 +2345,10 @@
             {
               "price_toman": 8429900.0,
               "checked_at": "2026-12-24 15:30:40"
+            },
+            {
+              "price_toman": 8429900.0,
+              "checked_at": "2026-12-25 02:14:56"
             }
           ]
         },
@@ -2287,15 +2359,15 @@
           },
           "url": "https://gooshishop.com/gsp-21569/گوشی-موبایل-شیائومی-redmi-note-14s-4g-ظرفیت-256-گیگابایت-رم-8-گیگابایت",
           "latest_price": {
-            "price_toman": 87544000.0,
+            "price_toman": 86924000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:42",
+            "checked_at": "2026-12-25 02:14:58",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:42"
+            "checked_at": "2026-12-25 02:14:58"
           },
           "price_history": [
             {
@@ -2365,6 +2437,10 @@
             {
               "price_toman": 87544000.0,
               "checked_at": "2026-12-24 15:30:42"
+            },
+            {
+              "price_toman": 86924000.0,
+              "checked_at": "2026-12-25 02:14:58"
             }
           ]
         },
@@ -2378,12 +2454,12 @@
             "price_toman": 83890000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:45",
+            "checked_at": "2026-12-25 02:15:00",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:45"
+            "checked_at": "2026-12-25 02:15:00"
           },
           "price_history": [
             {
@@ -2453,6 +2529,10 @@
             {
               "price_toman": 83890000.0,
               "checked_at": "2026-12-24 15:30:45"
+            },
+            {
+              "price_toman": 83890000.0,
+              "checked_at": "2026-12-25 02:15:00"
             }
           ]
         }
@@ -2460,8 +2540,8 @@
       "comparison": {
         "valid_store_count": 3,
         "cheapest": 8429900.0,
-        "most_expensive": 87544000.0,
-        "price_difference": 79114100.0,
+        "most_expensive": 86924000.0,
+        "price_difference": 78494100.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
@@ -2490,12 +2570,12 @@
             "price_toman": 83500000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:50",
+            "checked_at": "2026-12-25 02:15:05",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:50"
+            "checked_at": "2026-12-25 02:15:05"
           },
           "price_history": [
             {
@@ -2565,6 +2645,10 @@
             {
               "price_toman": 83500000.0,
               "checked_at": "2026-12-24 15:30:50"
+            },
+            {
+              "price_toman": 83500000.0,
+              "checked_at": "2026-12-25 02:15:05"
             }
           ]
         }
@@ -2599,15 +2683,15 @@
           },
           "url": "https://www.technolife.com/product-116578/گوشی-موبایل-شیائومی-مدل-poco-c71-ظرفیت-128-گیگابایت-رم-4-گیگابایت",
           "latest_price": {
-            "price_toman": 4459900.0,
+            "price_toman": 4396800.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:51",
+            "checked_at": "2026-12-25 02:15:05",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:51"
+            "checked_at": "2026-12-25 02:15:05"
           },
           "price_history": [
             {
@@ -2677,6 +2761,10 @@
             {
               "price_toman": 4459900.0,
               "checked_at": "2026-12-24 15:30:51"
+            },
+            {
+              "price_toman": 4396800.0,
+              "checked_at": "2026-12-25 02:15:05"
             }
           ]
         },
@@ -2687,15 +2775,15 @@
           },
           "url": "https://gooshishop.com/gsp-21872/گوشی-موبایل-شیائومی-مدل-پوکو-c71-4g-ظرفیت-128-گیگابایت-رم-4-گیگابایت",
           "latest_price": {
-            "price_toman": 44387000.0,
+            "price_toman": 43538000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:52",
+            "checked_at": "2026-12-25 02:15:06",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:52"
+            "checked_at": "2026-12-25 02:15:06"
           },
           "price_history": [
             {
@@ -2765,21 +2853,25 @@
             {
               "price_toman": 44387000.0,
               "checked_at": "2026-12-24 15:30:52"
+            },
+            {
+              "price_toman": 43538000.0,
+              "checked_at": "2026-12-25 02:15:06"
             }
           ]
         }
       ],
       "comparison": {
         "valid_store_count": 2,
-        "cheapest": 4459900.0,
-        "most_expensive": 44387000.0,
-        "price_difference": 39927100.0,
+        "cheapest": 4396800.0,
+        "most_expensive": 43538000.0,
+        "price_difference": 39141200.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
             "name": "تکنولایف"
           },
-          "price_toman": 4459900.0,
+          "price_toman": 4396800.0,
           "url": "https://www.technolife.com/product-116578/گوشی-موبایل-شیائومی-مدل-poco-c71-ظرفیت-128-گیگابایت-رم-4-گیگابایت"
         }
       }
@@ -2802,12 +2894,12 @@
             "price_toman": 6499900.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:53",
+            "checked_at": "2026-12-25 02:15:08",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:53"
+            "checked_at": "2026-12-25 02:15:08"
           },
           "price_history": [
             {
@@ -2877,6 +2969,10 @@
             {
               "price_toman": 6499900.0,
               "checked_at": "2026-12-24 15:30:53"
+            },
+            {
+              "price_toman": 6499900.0,
+              "checked_at": "2026-12-25 02:15:08"
             }
           ]
         },
@@ -2887,15 +2983,15 @@
           },
           "url": "https://gooshishop.com/gsp-24808/گوشی-موبایل-شیائومی-پوکو-c85-4g-ظرفیت-256-گیگابایت-رم-8-گیگابایت",
           "latest_price": {
-            "price_toman": 64495000.0,
+            "price_toman": 64699000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:54",
+            "checked_at": "2026-12-25 02:15:08",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:54"
+            "checked_at": "2026-12-25 02:15:08"
           },
           "price_history": [
             {
@@ -2965,6 +3061,10 @@
             {
               "price_toman": 64495000.0,
               "checked_at": "2026-12-24 15:30:54"
+            },
+            {
+              "price_toman": 64699000.0,
+              "checked_at": "2026-12-25 02:15:08"
             }
           ]
         }
@@ -2972,8 +3072,8 @@
       "comparison": {
         "valid_store_count": 2,
         "cheapest": 6499900.0,
-        "most_expensive": 64495000.0,
-        "price_difference": 57995100.0,
+        "most_expensive": 64699000.0,
+        "price_difference": 58199100.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
@@ -2999,15 +3099,15 @@
           },
           "url": "https://www.technolife.com/product-166010/گوشی-موبایل-شیائومی-redmi-15c-4g-دو-سیم-کارت-ظرفیت-256-گیگابایت-رم-8-گیگابایت",
           "latest_price": {
-            "price_toman": 6124900.0,
+            "price_toman": 6252000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:56",
+            "checked_at": "2026-12-25 02:15:10",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:56"
+            "checked_at": "2026-12-25 02:15:10"
           },
           "price_history": [
             {
@@ -3077,6 +3177,10 @@
             {
               "price_toman": 6124900.0,
               "checked_at": "2026-12-24 15:30:56"
+            },
+            {
+              "price_toman": 6252000.0,
+              "checked_at": "2026-12-25 02:15:10"
             }
           ]
         },
@@ -3087,15 +3191,15 @@
           },
           "url": "https://gooshishop.com/gsp-24820/گوشی-موبایل-شیائومی-ردمی-15c-4g-ظرفیت-256-گیگابایت-رم-8-گیگابایت",
           "latest_price": {
-            "price_toman": 64036000.0,
+            "price_toman": 65270000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:57",
+            "checked_at": "2026-12-25 02:15:11",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:57"
+            "checked_at": "2026-12-25 02:15:11"
           },
           "price_history": [
             {
@@ -3165,21 +3269,25 @@
             {
               "price_toman": 64036000.0,
               "checked_at": "2026-12-24 15:30:57"
+            },
+            {
+              "price_toman": 65270000.0,
+              "checked_at": "2026-12-25 02:15:11"
             }
           ]
         }
       ],
       "comparison": {
         "valid_store_count": 2,
-        "cheapest": 6124900.0,
-        "most_expensive": 64036000.0,
-        "price_difference": 57911100.0,
+        "cheapest": 6252000.0,
+        "most_expensive": 65270000.0,
+        "price_difference": 59018000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
             "name": "تکنولایف"
           },
-          "price_toman": 6124900.0,
+          "price_toman": 6252000.0,
           "url": "https://www.technolife.com/product-166010/گوشی-موبایل-شیائومی-redmi-15c-4g-دو-سیم-کارت-ظرفیت-256-گیگابایت-رم-8-گیگابایت"
         }
       }
@@ -3202,12 +3310,12 @@
             "price_toman": 13400000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:30:58",
+            "checked_at": "2026-12-25 02:15:13",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:30:58"
+            "checked_at": "2026-12-25 02:15:13"
           },
           "price_history": [
             {
@@ -3277,6 +3385,10 @@
             {
               "price_toman": 13400000.0,
               "checked_at": "2026-12-24 15:30:58"
+            },
+            {
+              "price_toman": 13400000.0,
+              "checked_at": "2026-12-25 02:15:13"
             }
           ]
         },
@@ -3290,12 +3402,12 @@
             "price_toman": 141200000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:31:02",
+            "checked_at": "2026-12-25 02:15:14",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:31:02"
+            "checked_at": "2026-12-25 02:15:14"
           },
           "price_history": [
             {
@@ -3365,6 +3477,10 @@
             {
               "price_toman": 141200000.0,
               "checked_at": "2026-12-24 15:31:02"
+            },
+            {
+              "price_toman": 141200000.0,
+              "checked_at": "2026-12-25 02:15:14"
             }
           ]
         }
@@ -3402,12 +3518,12 @@
             "price_toman": 134200000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:31:06",
+            "checked_at": "2026-12-25 02:15:19",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:31:06"
+            "checked_at": "2026-12-25 02:15:19"
           },
           "price_history": [
             {
@@ -3477,6 +3593,10 @@
             {
               "price_toman": 134200000.0,
               "checked_at": "2026-12-24 15:31:06"
+            },
+            {
+              "price_toman": 134200000.0,
+              "checked_at": "2026-12-25 02:15:19"
             }
           ]
         }
@@ -3514,12 +3634,12 @@
             "price_toman": 167800000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:31:11",
+            "checked_at": "2026-12-25 02:15:23",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:31:11"
+            "checked_at": "2026-12-25 02:15:23"
           },
           "price_history": [
             {
@@ -3589,6 +3709,10 @@
             {
               "price_toman": 167800000.0,
               "checked_at": "2026-12-24 15:31:11"
+            },
+            {
+              "price_toman": 167800000.0,
+              "checked_at": "2026-12-25 02:15:23"
             }
           ]
         }
@@ -3626,12 +3750,12 @@
             "price_toman": 61462340.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:31:16",
+            "checked_at": "2026-12-25 02:15:27",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:31:16"
+            "checked_at": "2026-12-25 02:15:27"
           },
           "price_history": [
             {
@@ -3701,6 +3825,10 @@
             {
               "price_toman": 61462340.0,
               "checked_at": "2026-12-24 15:31:16"
+            },
+            {
+              "price_toman": 61462340.0,
+              "checked_at": "2026-12-25 02:15:27"
             }
           ]
         }
@@ -3738,12 +3866,12 @@
             "price_toman": 47760109.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:31:21",
+            "checked_at": "2026-12-25 02:15:32",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:31:21"
+            "checked_at": "2026-12-25 02:15:32"
           },
           "price_history": [
             {
@@ -3813,6 +3941,10 @@
             {
               "price_toman": 47760109.0,
               "checked_at": "2026-12-24 15:31:21"
+            },
+            {
+              "price_toman": 47760109.0,
+              "checked_at": "2026-12-25 02:15:32"
             }
           ]
         }
@@ -3850,12 +3982,12 @@
             "price_toman": 277000000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2026-12-24 15:31:21",
+            "checked_at": "2026-12-25 02:15:32",
             "extraction_method": "json_ld"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2026-12-24 15:31:21"
+            "checked_at": "2026-12-25 02:15:32"
           },
           "price_history": [
             {
@@ -3925,6 +4057,10 @@
             {
               "price_toman": 277000000.0,
               "checked_at": "2026-12-24 15:31:21"
+            },
+            {
+              "price_toman": 277000000.0,
+              "checked_at": "2026-12-25 02:15:32"
             }
           ]
         }
