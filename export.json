@@ -1,6 +1,6 @@
 {
   "export_version": "1.0",
-  "generated_at": "2027-01-01T20:43:41",
+  "generated_at": "2027-01-02T09:00:19",
   "currency_standard": "IRT (تومان)",
   "stock_status_values": [
     "in_stock",
@@ -162,18 +162,14 @@
             "price_toman": 436000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:42:28",
+            "checked_at": "2027-01-02 08:56:01",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:42:28"
+            "checked_at": "2027-01-02 08:56:01"
           },
           "price_history": [
-            {
-              "price_toman": 449900.0,
-              "checked_at": "2026-12-21 21:31:29"
-            },
             {
               "price_toman": 460000.0,
               "checked_at": "2026-12-22 11:08:00"
@@ -277,6 +273,10 @@
             {
               "price_toman": 436000.0,
               "checked_at": "2027-01-01 20:42:28"
+            },
+            {
+              "price_toman": 436000.0,
+              "checked_at": "2027-01-02 08:56:01"
             }
           ]
         }
@@ -313,7 +313,7 @@
           "latest_price": null,
           "latest_stock": {
             "status": "unknown",
-            "checked_at": "2027-01-01 20:42:31"
+            "checked_at": "2027-01-02 08:56:04"
           },
           "price_history": []
         }
@@ -344,18 +344,14 @@
             "price_toman": 420000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:42:33",
+            "checked_at": "2027-01-02 08:56:07",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:42:33"
+            "checked_at": "2027-01-02 08:56:07"
           },
           "price_history": [
-            {
-              "price_toman": 400000.0,
-              "checked_at": "2026-12-21 21:31:34"
-            },
             {
               "price_toman": 420000.0,
               "checked_at": "2026-12-22 11:08:05"
@@ -471,6 +467,10 @@
             {
               "price_toman": 420000.0,
               "checked_at": "2027-01-01 20:42:33"
+            },
+            {
+              "price_toman": 420000.0,
+              "checked_at": "2027-01-02 08:56:07"
             }
           ]
         },
@@ -648,18 +648,14 @@
             "price_toman": 4350000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:42:36",
+            "checked_at": "2027-01-02 08:56:09",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:42:36"
+            "checked_at": "2027-01-02 08:56:09"
           },
           "price_history": [
-            {
-              "price_toman": 4296000.0,
-              "checked_at": "2026-12-21 21:31:37"
-            },
             {
               "price_toman": 4296000.0,
               "checked_at": "2026-12-22 11:08:08"
@@ -775,6 +771,10 @@
             {
               "price_toman": 4350000.0,
               "checked_at": "2027-01-01 20:42:36"
+            },
+            {
+              "price_toman": 4350000.0,
+              "checked_at": "2027-01-02 08:56:09"
             }
           ]
         },
@@ -949,21 +949,17 @@
           },
           "url": "https://www.technolife.com/product-167567/گوشی-موبایل-سامسونگ-مدل-galaxy-a17-4g-ظرفیت-128-گیگابایت-رم-6-گیگابایت---ویتنام",
           "latest_price": {
-            "price_toman": 9100000.0,
+            "price_toman": 9500000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:42:38",
+            "checked_at": "2027-01-02 08:56:12",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:42:38"
+            "checked_at": "2027-01-02 08:56:12"
           },
           "price_history": [
-            {
-              "price_toman": 7700000.0,
-              "checked_at": "2026-12-21 21:31:40"
-            },
             {
               "price_toman": 7690790.0,
               "checked_at": "2026-12-22 11:08:11"
@@ -1079,6 +1075,10 @@
             {
               "price_toman": 9100000.0,
               "checked_at": "2027-01-01 20:42:38"
+            },
+            {
+              "price_toman": 9500000.0,
+              "checked_at": "2027-01-02 08:56:12"
             }
           ]
         },
@@ -1225,15 +1225,15 @@
       ],
       "comparison": {
         "valid_store_count": 2,
-        "cheapest": 9100000.0,
+        "cheapest": 9500000.0,
         "most_expensive": 94218000.0,
-        "price_difference": 85118000.0,
+        "price_difference": 84718000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
             "name": "تکنولایف"
           },
-          "price_toman": 9100000.0,
+          "price_toman": 9500000.0,
           "url": "https://www.technolife.com/product-167567/گوشی-موبایل-سامسونگ-مدل-galaxy-a17-4g-ظرفیت-128-گیگابایت-رم-6-گیگابایت---ویتنام"
         }
       }
@@ -1253,21 +1253,17 @@
           },
           "url": "https://www.technolife.com/product-99485/گوشی-موبايل-سامسونگ-galaxy-a56-5g-ظرفیت-256-گیگابایت-رم-8-گیگابایت---ویتنام",
           "latest_price": {
-            "price_toman": 17100000.0,
+            "price_toman": 17135600.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:42:41",
+            "checked_at": "2027-01-02 08:56:14",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:42:41"
+            "checked_at": "2027-01-02 08:56:14"
           },
           "price_history": [
-            {
-              "price_toman": 15200000.0,
-              "checked_at": "2026-12-21 21:31:42"
-            },
             {
               "price_toman": 15440000.0,
               "checked_at": "2026-12-22 11:08:13"
@@ -1331,6 +1327,10 @@
             {
               "price_toman": 17100000.0,
               "checked_at": "2027-01-01 20:42:41"
+            },
+            {
+              "price_toman": 17135600.0,
+              "checked_at": "2027-01-02 08:56:14"
             }
           ]
         },
@@ -1589,15 +1589,15 @@
       ],
       "comparison": {
         "valid_store_count": 3,
-        "cheapest": 17100000.0,
+        "cheapest": 17135600.0,
         "most_expensive": 174420000.0,
-        "price_difference": 157320000.0,
+        "price_difference": 157284400.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
             "name": "تکنولایف"
           },
-          "price_toman": 17100000.0,
+          "price_toman": 17135600.0,
           "url": "https://www.technolife.com/product-99485/گوشی-موبايل-سامسونگ-galaxy-a56-5g-ظرفیت-256-گیگابایت-رم-8-گیگابایت---ویتنام"
         }
       }
@@ -1620,18 +1620,14 @@
             "price_toman": 14900000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:42:48",
+            "checked_at": "2027-01-02 08:59:59",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:42:48"
+            "checked_at": "2027-01-02 08:59:59"
           },
           "price_history": [
-            {
-              "price_toman": 13100000.0,
-              "checked_at": "2026-12-21 21:31:50"
-            },
             {
               "price_toman": 13300000.0,
               "checked_at": "2026-12-22 11:08:19"
@@ -1747,6 +1743,10 @@
             {
               "price_toman": 14900000.0,
               "checked_at": "2027-01-01 20:42:48"
+            },
+            {
+              "price_toman": 14900000.0,
+              "checked_at": "2027-01-02 08:59:59"
             }
           ]
         },
@@ -2020,18 +2020,14 @@
             "price_toman": 19000000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:42:53",
+            "checked_at": "2027-01-02 09:00:01",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:42:53"
+            "checked_at": "2027-01-02 09:00:01"
           },
           "price_history": [
-            {
-              "price_toman": 16900000.0,
-              "checked_at": "2026-12-21 21:31:55"
-            },
             {
               "price_toman": 16900000.0,
               "checked_at": "2026-12-22 11:08:23"
@@ -2147,6 +2143,10 @@
             {
               "price_toman": 19000000.0,
               "checked_at": "2027-01-01 20:42:53"
+            },
+            {
+              "price_toman": 19000000.0,
+              "checked_at": "2027-01-02 09:00:01"
             }
           ]
         },
@@ -2324,18 +2324,14 @@
             "price_toman": 24837000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:42:56",
+            "checked_at": "2027-01-02 09:00:04",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:42:56"
+            "checked_at": "2027-01-02 09:00:04"
           },
           "price_history": [
-            {
-              "price_toman": 21518100.0,
-              "checked_at": "2026-12-21 21:31:58"
-            },
             {
               "price_toman": 21389900.0,
               "checked_at": "2026-12-22 11:08:26"
@@ -2451,6 +2447,10 @@
             {
               "price_toman": 24837000.0,
               "checked_at": "2027-01-01 20:42:56"
+            },
+            {
+              "price_toman": 24837000.0,
+              "checked_at": "2027-01-02 09:00:04"
             }
           ]
         },
@@ -3079,21 +3079,17 @@
           },
           "url": "https://www.technolife.com/product-107882/گوشی-موبایل-شیائومی-مدل-redmi-note-14s-4g-ظرفیت-256-گیگابایت-رم-8-گیگابایت",
           "latest_price": {
-            "price_toman": 9089900.0,
+            "price_toman": 9680900.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:43:02",
+            "checked_at": "2027-01-02 09:00:07",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:43:02"
+            "checked_at": "2027-01-02 09:00:07"
           },
           "price_history": [
-            {
-              "price_toman": 8480000.0,
-              "checked_at": "2026-12-21 21:32:06"
-            },
             {
               "price_toman": 8429900.0,
               "checked_at": "2026-12-22 11:08:32"
@@ -3209,6 +3205,10 @@
             {
               "price_toman": 9089900.0,
               "checked_at": "2027-01-01 20:43:02"
+            },
+            {
+              "price_toman": 9680900.0,
+              "checked_at": "2027-01-02 09:00:07"
             }
           ]
         },
@@ -3495,15 +3495,15 @@
       ],
       "comparison": {
         "valid_store_count": 3,
-        "cheapest": 9089900.0,
+        "cheapest": 9680900.0,
         "most_expensive": 88400000.0,
-        "price_difference": 79310100.0,
+        "price_difference": 78719100.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
             "name": "تکنولایف"
           },
-          "price_toman": 9089900.0,
+          "price_toman": 9680900.0,
           "url": "https://www.technolife.com/product-107882/گوشی-موبایل-شیائومی-مدل-redmi-note-14s-4g-ظرفیت-256-گیگابایت-رم-8-گیگابایت"
         }
       }
@@ -3687,21 +3687,17 @@
           },
           "url": "https://www.technolife.com/product-116578/گوشی-موبایل-شیائومی-مدل-poco-c71-ظرفیت-128-گیگابایت-رم-4-گیگابایت",
           "latest_price": {
-            "price_toman": 4990000.0,
+            "price_toman": 4424000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:43:12",
+            "checked_at": "2027-01-02 09:00:12",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:43:12"
+            "checked_at": "2027-01-02 09:00:12"
           },
           "price_history": [
-            {
-              "price_toman": 4424200.0,
-              "checked_at": "2026-12-21 21:32:16"
-            },
             {
               "price_toman": 4424250.0,
               "checked_at": "2026-12-22 11:08:41"
@@ -3817,6 +3813,10 @@
             {
               "price_toman": 4990000.0,
               "checked_at": "2027-01-01 20:43:12"
+            },
+            {
+              "price_toman": 4424000.0,
+              "checked_at": "2027-01-02 09:00:12"
             }
           ]
         },
@@ -3963,15 +3963,15 @@
       ],
       "comparison": {
         "valid_store_count": 2,
-        "cheapest": 4990000.0,
+        "cheapest": 4424000.0,
         "most_expensive": 47430000.0,
-        "price_difference": 42440000.0,
+        "price_difference": 43006000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
             "name": "تکنولایف"
           },
-          "price_toman": 4990000.0,
+          "price_toman": 4424000.0,
           "url": "https://www.technolife.com/product-116578/گوشی-موبایل-شیائومی-مدل-poco-c71-ظرفیت-128-گیگابایت-رم-4-گیگابایت"
         }
       }
@@ -3994,18 +3994,14 @@
             "price_toman": 6999900.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:43:14",
+            "checked_at": "2027-01-02 09:00:14",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:43:14"
+            "checked_at": "2027-01-02 09:00:14"
           },
           "price_history": [
-            {
-              "price_toman": 6499900.0,
-              "checked_at": "2026-12-21 21:32:18"
-            },
             {
               "price_toman": 6400100.0,
               "checked_at": "2026-12-22 11:08:43"
@@ -4121,6 +4117,10 @@
             {
               "price_toman": 6999900.0,
               "checked_at": "2027-01-01 20:43:14"
+            },
+            {
+              "price_toman": 6999900.0,
+              "checked_at": "2027-01-02 09:00:14"
             }
           ]
         },
@@ -4295,21 +4295,17 @@
           },
           "url": "https://www.technolife.com/product-166010/گوشی-موبایل-شیائومی-redmi-15c-4g-دو-سیم-کارت-ظرفیت-256-گیگابایت-رم-8-گیگابایت",
           "latest_price": {
-            "price_toman": 6992800.0,
+            "price_toman": 6799000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:43:17",
+            "checked_at": "2027-01-02 09:00:17",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:43:17"
+            "checked_at": "2027-01-02 09:00:17"
           },
           "price_history": [
-            {
-              "price_toman": 6099900.0,
-              "checked_at": "2026-12-21 21:32:21"
-            },
             {
               "price_toman": 6099900.0,
               "checked_at": "2026-12-22 11:08:46"
@@ -4425,6 +4421,10 @@
             {
               "price_toman": 6992800.0,
               "checked_at": "2027-01-01 20:43:17"
+            },
+            {
+              "price_toman": 6799000.0,
+              "checked_at": "2027-01-02 09:00:17"
             }
           ]
         },
@@ -4571,15 +4571,15 @@
       ],
       "comparison": {
         "valid_store_count": 2,
-        "cheapest": 6992800.0,
+        "cheapest": 6799000.0,
         "most_expensive": 69340000.0,
-        "price_difference": 62347200.0,
+        "price_difference": 62541000.0,
         "cheapest_buyable_offer": {
           "store": {
             "code": "technolife",
             "name": "تکنولایف"
           },
-          "price_toman": 6992800.0,
+          "price_toman": 6799000.0,
           "url": "https://www.technolife.com/product-166010/گوشی-موبایل-شیائومی-redmi-15c-4g-دو-سیم-کارت-ظرفیت-256-گیگابایت-رم-8-گیگابایت"
         }
       }
@@ -4602,18 +4602,14 @@
             "price_toman": 13220000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-01 20:43:20",
+            "checked_at": "2027-01-02 09:00:19",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-01 20:43:20"
+            "checked_at": "2027-01-02 09:00:19"
           },
           "price_history": [
-            {
-              "price_toman": 13400000.0,
-              "checked_at": "2026-12-21 21:32:24"
-            },
             {
               "price_toman": 13400000.0,
               "checked_at": "2026-12-22 11:08:48"
@@ -4729,6 +4725,10 @@
             {
               "price_toman": 13220000.0,
               "checked_at": "2027-01-01 20:43:20"
+            },
+            {
+              "price_toman": 13220000.0,
+              "checked_at": "2027-01-02 09:00:19"
             }
           ]
         },
