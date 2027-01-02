@@ -1,6 +1,6 @@
 {
   "export_version": "1.0",
-  "generated_at": "2027-01-02T09:00:19",
+  "generated_at": "2027-01-02T16:08:27",
   "currency_standard": "IRT (تومان)",
   "stock_status_values": [
     "in_stock",
@@ -162,18 +162,14 @@
             "price_toman": 436000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 08:56:01",
+            "checked_at": "2027-01-02 16:04:17",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 08:56:01"
+            "checked_at": "2027-01-02 16:04:17"
           },
           "price_history": [
-            {
-              "price_toman": 460000.0,
-              "checked_at": "2026-12-22 11:08:00"
-            },
             {
               "price_toman": 460000.0,
               "checked_at": "2026-12-22 18:55:41"
@@ -277,6 +273,10 @@
             {
               "price_toman": 436000.0,
               "checked_at": "2027-01-02 08:56:01"
+            },
+            {
+              "price_toman": 436000.0,
+              "checked_at": "2027-01-02 16:04:17"
             }
           ]
         }
@@ -313,7 +313,7 @@
           "latest_price": null,
           "latest_stock": {
             "status": "unknown",
-            "checked_at": "2027-01-02 08:56:04"
+            "checked_at": "2027-01-02 16:04:20"
           },
           "price_history": []
         }
@@ -344,18 +344,14 @@
             "price_toman": 420000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 08:56:07",
+            "checked_at": "2027-01-02 16:04:22",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 08:56:07"
+            "checked_at": "2027-01-02 16:04:22"
           },
           "price_history": [
-            {
-              "price_toman": 420000.0,
-              "checked_at": "2026-12-22 11:08:05"
-            },
             {
               "price_toman": 420000.0,
               "checked_at": "2026-12-22 18:55:46"
@@ -471,6 +467,10 @@
             {
               "price_toman": 420000.0,
               "checked_at": "2027-01-02 08:56:07"
+            },
+            {
+              "price_toman": 420000.0,
+              "checked_at": "2027-01-02 16:04:22"
             }
           ]
         },
@@ -648,18 +648,14 @@
             "price_toman": 4350000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 08:56:09",
+            "checked_at": "2027-01-02 16:04:24",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 08:56:09"
+            "checked_at": "2027-01-02 16:04:24"
           },
           "price_history": [
-            {
-              "price_toman": 4296000.0,
-              "checked_at": "2026-12-22 11:08:08"
-            },
             {
               "price_toman": 4218260.0,
               "checked_at": "2026-12-22 18:55:48"
@@ -775,6 +771,10 @@
             {
               "price_toman": 4350000.0,
               "checked_at": "2027-01-02 08:56:09"
+            },
+            {
+              "price_toman": 4350000.0,
+              "checked_at": "2027-01-02 16:04:24"
             }
           ]
         },
@@ -952,18 +952,14 @@
             "price_toman": 9500000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 08:56:12",
+            "checked_at": "2027-01-02 16:04:27",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 08:56:12"
+            "checked_at": "2027-01-02 16:04:27"
           },
           "price_history": [
-            {
-              "price_toman": 7690790.0,
-              "checked_at": "2026-12-22 11:08:11"
-            },
             {
               "price_toman": 7761000.0,
               "checked_at": "2026-12-22 18:55:51"
@@ -1079,6 +1075,10 @@
             {
               "price_toman": 9500000.0,
               "checked_at": "2027-01-02 08:56:12"
+            },
+            {
+              "price_toman": 9500000.0,
+              "checked_at": "2027-01-02 16:04:27"
             }
           ]
         },
@@ -1256,18 +1256,14 @@
             "price_toman": 17135600.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 08:56:14",
+            "checked_at": "2027-01-02 16:04:30",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 08:56:14"
+            "checked_at": "2027-01-02 16:04:30"
           },
           "price_history": [
-            {
-              "price_toman": 15440000.0,
-              "checked_at": "2026-12-22 11:08:13"
-            },
             {
               "price_toman": 15550000.0,
               "checked_at": "2026-12-22 18:55:54"
@@ -1331,6 +1327,10 @@
             {
               "price_toman": 17135600.0,
               "checked_at": "2027-01-02 08:56:14"
+            },
+            {
+              "price_toman": 17135600.0,
+              "checked_at": "2027-01-02 16:04:30"
             }
           ]
         },
@@ -1620,18 +1620,14 @@
             "price_toman": 14900000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 08:59:59",
+            "checked_at": "2027-01-02 16:08:10",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 08:59:59"
+            "checked_at": "2027-01-02 16:08:10"
           },
           "price_history": [
-            {
-              "price_toman": 13300000.0,
-              "checked_at": "2026-12-22 11:08:19"
-            },
             {
               "price_toman": 13300000.0,
               "checked_at": "2026-12-22 18:56:00"
@@ -1747,6 +1743,10 @@
             {
               "price_toman": 14900000.0,
               "checked_at": "2027-01-02 08:59:59"
+            },
+            {
+              "price_toman": 14900000.0,
+              "checked_at": "2027-01-02 16:08:10"
             }
           ]
         },
@@ -2020,18 +2020,14 @@
             "price_toman": 19000000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 09:00:01",
+            "checked_at": "2027-01-02 16:08:12",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 09:00:01"
+            "checked_at": "2027-01-02 16:08:12"
           },
           "price_history": [
-            {
-              "price_toman": 16900000.0,
-              "checked_at": "2026-12-22 11:08:23"
-            },
             {
               "price_toman": 16900000.0,
               "checked_at": "2026-12-22 18:56:04"
@@ -2147,6 +2143,10 @@
             {
               "price_toman": 19000000.0,
               "checked_at": "2027-01-02 09:00:01"
+            },
+            {
+              "price_toman": 19000000.0,
+              "checked_at": "2027-01-02 16:08:12"
             }
           ]
         },
@@ -2324,18 +2324,14 @@
             "price_toman": 24837000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 09:00:04",
+            "checked_at": "2027-01-02 16:08:15",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 09:00:04"
+            "checked_at": "2027-01-02 16:08:15"
           },
           "price_history": [
-            {
-              "price_toman": 21389900.0,
-              "checked_at": "2026-12-22 11:08:26"
-            },
             {
               "price_toman": 21400000.0,
               "checked_at": "2026-12-22 18:56:07"
@@ -2451,6 +2447,10 @@
             {
               "price_toman": 24837000.0,
               "checked_at": "2027-01-02 09:00:04"
+            },
+            {
+              "price_toman": 24837000.0,
+              "checked_at": "2027-01-02 16:08:15"
             }
           ]
         },
@@ -3082,18 +3082,14 @@
             "price_toman": 9680900.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 09:00:07",
+            "checked_at": "2027-01-02 16:08:17",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 09:00:07"
+            "checked_at": "2027-01-02 16:08:17"
           },
           "price_history": [
-            {
-              "price_toman": 8429900.0,
-              "checked_at": "2026-12-22 11:08:32"
-            },
             {
               "price_toman": 8429900.0,
               "checked_at": "2026-12-22 18:56:13"
@@ -3209,6 +3205,10 @@
             {
               "price_toman": 9680900.0,
               "checked_at": "2027-01-02 09:00:07"
+            },
+            {
+              "price_toman": 9680900.0,
+              "checked_at": "2027-01-02 16:08:17"
             }
           ]
         },
@@ -3690,18 +3690,14 @@
             "price_toman": 4424000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 09:00:12",
+            "checked_at": "2027-01-02 16:08:20",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 09:00:12"
+            "checked_at": "2027-01-02 16:08:20"
           },
           "price_history": [
-            {
-              "price_toman": 4424250.0,
-              "checked_at": "2026-12-22 11:08:41"
-            },
             {
               "price_toman": 4190000.0,
               "checked_at": "2026-12-22 18:56:22"
@@ -3817,6 +3813,10 @@
             {
               "price_toman": 4424000.0,
               "checked_at": "2027-01-02 09:00:12"
+            },
+            {
+              "price_toman": 4424000.0,
+              "checked_at": "2027-01-02 16:08:20"
             }
           ]
         },
@@ -3994,18 +3994,14 @@
             "price_toman": 6999900.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 09:00:14",
+            "checked_at": "2027-01-02 16:08:22",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 09:00:14"
+            "checked_at": "2027-01-02 16:08:22"
           },
           "price_history": [
-            {
-              "price_toman": 6400100.0,
-              "checked_at": "2026-12-22 11:08:43"
-            },
             {
               "price_toman": 6260000.0,
               "checked_at": "2026-12-22 18:56:24"
@@ -4121,6 +4117,10 @@
             {
               "price_toman": 6999900.0,
               "checked_at": "2027-01-02 09:00:14"
+            },
+            {
+              "price_toman": 6999900.0,
+              "checked_at": "2027-01-02 16:08:22"
             }
           ]
         },
@@ -4298,18 +4298,14 @@
             "price_toman": 6799000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 09:00:17",
+            "checked_at": "2027-01-02 16:08:24",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 09:00:17"
+            "checked_at": "2027-01-02 16:08:24"
           },
           "price_history": [
-            {
-              "price_toman": 6099900.0,
-              "checked_at": "2026-12-22 11:08:46"
-            },
             {
               "price_toman": 6124900.0,
               "checked_at": "2026-12-22 18:56:27"
@@ -4425,6 +4421,10 @@
             {
               "price_toman": 6799000.0,
               "checked_at": "2027-01-02 09:00:17"
+            },
+            {
+              "price_toman": 6799000.0,
+              "checked_at": "2027-01-02 16:08:24"
             }
           ]
         },
@@ -4602,18 +4602,14 @@
             "price_toman": 13220000.0,
             "currency_raw": "IRR",
             "is_valid": true,
-            "checked_at": "2027-01-02 09:00:19",
+            "checked_at": "2027-01-02 16:08:26",
             "extraction_method": "adapter_specific:next_data"
           },
           "latest_stock": {
             "status": "in_stock",
-            "checked_at": "2027-01-02 09:00:19"
+            "checked_at": "2027-01-02 16:08:26"
           },
           "price_history": [
-            {
-              "price_toman": 13400000.0,
-              "checked_at": "2026-12-22 11:08:48"
-            },
             {
               "price_toman": 13400000.0,
               "checked_at": "2026-12-22 18:56:29"
@@ -4729,6 +4725,10 @@
             {
               "price_toman": 13220000.0,
               "checked_at": "2027-01-02 09:00:19"
+            },
+            {
+              "price_toman": 13220000.0,
+              "checked_at": "2027-01-02 16:08:26"
             }
           ]
         },
